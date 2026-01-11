@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>About | Enterprise Knowledge Assistant</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="brand">Enterprise RAG</div>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/chat">Ask</a>
+        <a href="/knowledge">Knowledge Base</a>
+        <a href="/about" class="active">About</a>
+    </nav>
+</nav>
+
+<div class="container">
+
+    <!-- TITLE -->
+    <h1>About the Enterprise Knowledge Assistant</h1>
+
+    <!-- INTRO -->
+    <p class="intro">
+        The Enterprise Knowledge Assistant is an AI-powered system designed to help employees
+        quickly find accurate answers from internal company documents such as HR policies,
+        IT guidelines, and employee FAQs.
+    </p>
+
+    <!-- PROBLEM -->
+    <section class="section">
+        <h2>Problem Statement</h2>
+        <p>
+            In organizations, important information is often scattered across multiple documents
+            and PDFs. Employees spend unnecessary time searching for answers or contacting HR and IT
+            teams for simple queries.
+        </p>
+        <p>
+            This leads to repetitive questions, reduced productivity, and delayed responses.
+        </p>
+    </section>
+
+    <!-- SOLUTION -->
+    <section class="section">
+        <h2>Solution Overview</h2>
+        <p>
+            This system acts as a centralized AI assistant that:
+        </p>
+        <ul>
+            <li>Reads internal company documents</li>
+            <li>Understands user questions</li>
+            <li>Finds relevant information</li>
+            <li>Answers strictly using company-approved data</li>
+        </ul>
+    </section>
+
+    <!-- ARCHITECTURE -->
+    <section class="section">
+        <h2>System Architecture</h2>
+        <p>The system follows a Retrieval-Augmented Generation (RAG) pipeline:</p>
+
+        <div class="architecture">
+            <span>Documents</span> →
+            <span>Chunking</span> →
+            <span>Embeddings</span> →
+            <span>FAISS Search</span> →
+            <span>Relevant Context</span> →
+            <span>AI Answer</span>
+        </div>
+
+        <p class="small-text">
+            The AI generates answers only from retrieved document content, preventing hallucination.
+        </p>
+    </section>
+
+    <!-- TECH STACK -->
+    <section class="section">
+        <h2>Technology Stack</h2>
+        <ul>
+            <li><b>Backend:</b> Python, Flask</li>
+            <li><b>Embedding Model:</b> Sentence Transformers</li>
+            <li><b>Vector Search:</b> FAISS</li>
+            <li><b>Frontend:</b> HTML, CSS, JavaScript</li>
+        </ul>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section">
+        <h2>Key Features</h2>
+        <ul>
+            <li>Natural language question answering</li>
+            <li>Fast and accurate document retrieval</li>
+            <li>Answers limited to internal knowledge</li>
+            <li>Easy-to-use web interface</li>
+        </ul>
+    </section>
+
+    <!-- RESPONSIBLE AI -->
+    <section class="section warning">
+        <h2>Responsible AI Usage</h2>
+        <p>
+            This assistant does not access the internet or external data sources.
+            All answers are generated strictly from internal company documents.
+        </p>
+    </section>
+
+</div>
+
+</body>
+</html>

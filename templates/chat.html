@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ask a Question</title>
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="/static/css/style.css">
+
+    <!-- Simple responsiveness -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="brand">Enterprise RAG</div>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/chat" class="active">Ask</a>
+        <a href="/knowledge">Knowledge Base</a>
+        <a href="/about">About</a>
+    </nav>
+</nav>
+
+<div class="container">
+    <h2>Ask the Knowledge Base</h2>
+
+    <!-- Question input -->
+    <textarea
+        id="question"
+        placeholder="Type your question here... (e.g., What are the working hours?)"
+        rows="4"
+    ></textarea>
+
+    <!-- Ask button -->
+    <button onclick="askQuestion()">Ask</button>
+
+    <!-- Answer section -->
+    <div class="answer-section">
+        <h3>Answer</h3>
+        <div id="answer" class="answer-box">
+            Ask a question to see the answer here.
+        </div>
+    </div>
+</div>
+
+<!-- Chat JS -->
+<script src="/static/js/chat.js"></script>
+
+</body>
+</html>

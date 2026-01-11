@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Knowledge Base</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="brand">Enterprise RAG</div>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/chat">Ask</a>
+        <a href="/knowledge" class="active">Knowledge Base</a>
+        <a href="/about">About</a>
+    </nav>
+</nav>
+
+<div class="container">
+    <h1>Knowledge Base</h1>
+    <p class="muted">Manage and inspect uploaded documents and their indexing status.</p>
+
+    <div class="kb-controls">
+        <div class="kb-search">
+            <input id="kb-search" type="search" placeholder="Search documents by name or status..." aria-label="Search knowledge base">
+        </div>
+        <button id="kb-refresh" class="kb-refresh">Refresh</button>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Document Name</th>
+                <th>Chunks</th>
+                <th>Indexed On</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody id="kb-table"></tbody>
+    </table>
+</div>
+
+<script src="/static/js/knowledge.js"></script>
+</body>
+</html>
